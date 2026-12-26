@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 32px 20px; min-height: 100vh; font-family: "Segoe UI", system-ui, sans-serif; line-height: 1.7; background: linear-gradient(160deg, #0f1530, #1c2458 60%, #123a52); color: #eef1ff; }
+h1 { max-width: 960px; margin: 0 auto 24px; font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; }
+nav, main { max-width: 960px; margin: 0 auto; }
+nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+button { padding: 12px 16px; text-align: left; font: inherit; color: inherit; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 12px; cursor: pointer; transition: transform .2s, background .2s; }
+button:hover { transform: translateY(-3px); background: rgba(255,255,255,.16); }
+button.aktif { background: #5ee0d0; border-color: #5ee0d0; color: #0f1530; font-weight: 700; }
+section { margin-top: 24px; padding: 28px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 18px; backdrop-filter: blur(10px); }
+section h2 { margin-top: 0; color: #5ee0d0; }
+section p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.anggota { max-width: 960px; margin: 0 auto 24px; padding: 16px 24px; background: rgba(255,255,255,.08); border-radius: 14px; }
+.anggota h3 { margin: 0; color: #5ee0d0; }
